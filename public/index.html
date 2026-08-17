@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Donor Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🩸 Blood Donation & Emergency Donor Finder</h1>
+
+<div class="container">
+
+    <h2>Register Blood Donor</h2>
+
+    <input type="text" id="name" placeholder="Donor Name">
+
+    <select id="bloodGroup">
+        <option value="">Select Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+        <option>O+</option>
+        <option>O-</option>
+    </select>
+
+    <input type="text" id="phone" placeholder="Contact Number">
+    <input type="text" id="location" placeholder="Location">
+
+    <select id="availability">
+        <option value="">Availability</option>
+        <option>Available</option>
+        <option>Not Available</option>
+    </select>
+
+    <button onclick="addDonor()">Register Donor</button>
+
+    <hr>
+
+    <h2>Find Donor</h2>
+
+    <select id="searchBlood" onchange="searchDonor()">
+        <option value="">All Blood Groups</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+        <option>O+</option>
+        <option>O-</option>
+    </select>
+
+    <div id="donorList"></div>
+
+    <hr>
+
+    <h2>🚨 Emergency Blood Request</h2>
+
+    <input type="text" id="patient" placeholder="Patient Name">
+    <input type="text" id="hospital" placeholder="Hospital Name">
+
+    <select id="requiredBlood">
+        <option value="">Required Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+        <option>O+</option>
+        <option>O-</option>
+    </select>
+
+    <input type="number" id="quantity" placeholder="Required Quantity (units)">
+    <input type="text" id="hospitalLocation" placeholder="Hospital Location">
+    <input type="text" id="contact" placeholder="Contact Number">
+
+    <textarea id="description"
+        placeholder="Emergency Description"></textarea>
+
+    <button onclick="createRequest()">Create Emergency Request</button>
+
+    <div id="requestList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
